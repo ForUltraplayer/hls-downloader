@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows-0078D4" alt="Windows">
   <img src="https://img.shields.io/badge/Language-Python%203.10%2B-3776AB" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/Requires-Chrome%20%C2%B7%20FFmpeg-555555" alt="Chrome and FFmpeg">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
   <a href="#빠른-시작">빠른 시작</a> ·
   <a href="#세부-레퍼런스">세부 레퍼런스</a> ·
   <a href="#개발-및-빌드">개발 · 빌드</a> ·
-  <a href="#안내">안내</a>
+  <a href="#라이선스">라이선스</a>
 </p>
 
 ---
@@ -128,6 +129,6 @@ powershell -NoProfile -File build.ps1 -BuildDirectory C:\Temp\hls-build
 
 Git에는 사용자 설정, 브라우저 프로필, 쿠키, 로그, 다운로드 파일 및 빌드 산출물을 포함하지 않습니다.
 
-## 안내
+## 라이선스
 
-현재 저장소에는 별도의 라이선스 파일이 포함되어 있지 않습니다.
+[MIT](LICENSE) 라이선스로 배포합니다.

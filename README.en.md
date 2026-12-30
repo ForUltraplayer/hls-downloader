@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows-0078D4" alt="Windows">
   <img src="https://img.shields.io/badge/Language-Python%203.10%2B-3776AB" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/Requires-Chrome%20%C2%B7%20FFmpeg-555555" alt="Chrome and FFmpeg">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
   <a href="#quick-start">Quick Start</a> ·
   <a href="#reference">Reference</a> ·
   <a href="#development-and-build">Development</a> ·
-  <a href="#notice">Notice</a>
+  <a href="#license">License</a>
 </p>
 
 ---
@@ -128,6 +129,6 @@ powershell -NoProfile -File build.ps1 -BuildDirectory C:\Temp\hls-build
 
 User settings, browser profiles, cookies, logs, downloads, and build outputs are excluded from Git.
 
-## Notice
+## License
 
-No separate license file is currently included in this repository.
+Distributed under the [MIT](LICENSE) License.
